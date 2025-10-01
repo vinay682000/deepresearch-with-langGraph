@@ -1,0 +1,17 @@
+follow this course to learn more about the agent 
+
+https://academy.langchain.com/courses/take/deep-research-with-langgraph
+
+git clone https://github.com/langchain-ai/deep_research_from_scratch
+cd deep_research_from_scratch
+uv run jupyter notebook
+
+-- to run the project
+cd deep_research_from_scratch
+uvx --refresh --from "langgraph-cli[inmem]" --with-editable . --python 3.11 langgraph dev --allow-blocking
+
+
+______________
+tavily API key
+openAI API key
+langsmith API key
